@@ -1,0 +1,5 @@
+AD:Şaiq
+SOYAD:Mahmudov
+YAS:19
+UNIVERSITET:AzTU
+RAYON:Ağdam
